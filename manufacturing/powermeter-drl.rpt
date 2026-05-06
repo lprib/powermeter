@@ -1,0 +1,24 @@
+Drill report for powermeter.kicad_pcb
+Created on 2026-05-06T22:26:10
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'powermeter-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (14 holes))
+    T2  1.000mm  0.0394"  (10 holes))
+
+    Total plated holes count 24
+
+
+Drill file 'powermeter-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+    T1  2.200mm  0.0866"  (2 holes))
+
+    Total unplated holes count 2

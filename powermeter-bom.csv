@@ -1,0 +1,8 @@
+"Comment","Designator","Footprint","LCSC Part Number"
+"100n","C1","Capacitor_SMD:C_0402_1005Metric","C1525"
+"KDT00030TR","Q1","Diode_SMD:D_0603_1608Metric","C891348"
+"10k","R1,R2,R3,R4","Resistor_SMD:R_0402_1005Metric","C25744"
+"4.7k","R5","Resistor_SMD:R_0402_1005Metric","C25900"
+"TC33X-2-103E 10K","RV1","Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical","C719176"
+"TS-1088-AR02016","SW1,SW2","Button_Switch_SMD:SW_SPST_TS-1088-xR020","C720477"
+"TM1652","U2","Package_SO:SOIC-16_3.9x9.9mm_P1.27mm","C52186"
